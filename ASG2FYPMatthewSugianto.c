@@ -2,6 +2,7 @@
 
 int main()
 {
+    // sugussugus
     char nama[100];
     char bahasa[100];
     
